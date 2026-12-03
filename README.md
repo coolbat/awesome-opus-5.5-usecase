@@ -151,6 +151,7 @@ Playable scenes and games built with Opus 5.5 — live links included when publi
 - [Slopcinante (OpenSCAD Rocinante)](https://github.com/ijanos/slopcinante) — A 3D OpenSCAD model of the Rocinante from *The Expanse*, which the README says was vibed with Claude Opus 5.5 from a side-view reference (0★).
 - [Anime Clash (Minecraft mod)](https://github.com/SlashTestYt/anime-clash) — A NeoForge Minecraft 26.3 mod with 18 parody anime fighters, made by Claude Opus 5.5 High for a Low-vs-High YouTube comparison (0★).
 - [Learn Arduino (interactive 3D)](https://learn-arduino-red.vercel.app) — An 11-lesson interactive 3D Arduino Uno course in the browser (wire LEDs, sensors, motors, run code), which @DilumSanjaya says was made with Opus 5.5. **[▶ Live](https://learn-arduino-red.vercel.app)** · [X post](https://x.com/DilumSanjaya/status/2112587730542854263)
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/) — A 3D modular spaceship builder and ranked 1,000-place space auto-battler with 289 parts and 30 hulls, built with Claude Opus 5.5, Claude Code, and Three.js WebGL2 (Web + Android). **[▶ Play](https://antgames.ai/play/warship-workshop/)** · [AI disclosure](https://antgames-ai.itch.io/warship-workshop)
 
 
 ---

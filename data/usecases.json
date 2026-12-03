@@ -8886,5 +8886,17 @@
     "stars": 0,
     "notes": "StefanRohringer; created 2026-10-12 22:08 UTC. Results as of 2026-10-13 per README.",
     "added": "2026-10-13"
+  },
+  {
+    "id": "warship-workshop",
+    "title": "Warship Workshop",
+    "url": "https://antgames.ai/play/warship-workshop/",
+    "demo_url": "https://antgames.ai/play/warship-workshop/",
+    "description": "A 3D modular spaceship builder and ranked 1,000-place space auto-battler with 289 parts and 30 hulls, built with Claude Opus 5.5, Claude Code, and Three.js WebGL2.",
+    "source": "web",
+    "category": "games-3d",
+    "stars": null,
+    "notes": "Ant Games (Web + Android); AI disclosure on https://antgames-ai.itch.io/warship-workshop.",
+    "added": "2026-12-03"
   }
 ]
