@@ -349,7 +349,7 @@ Third-party evals, launch-day benches, and model-vs-model writeups.
 
 ## Videos (from X)
 
-Video works made with Claude Opus 5.5, each linked to the creator's original X post (`@author`). Every post was checked to exist, mention Opus 5.5, and carry a video. Reposts of the same video are listed once under the original creator. 1454 entries (last updated 2026-12-16).
+Video works made with Claude Opus 5.5, each linked to the creator's original X post (`@author`). Every post was checked to exist, mention Opus 5.5, and carry a video. Reposts of the same video are listed once under the original creator. 1456 entries (last updated 2026-12-17).
 
 ### Motion design & code-drawn animation
 
@@ -1305,6 +1305,7 @@ Video works made with Claude Opus 5.5, each linked to the creator's original X p
 - [A house from sketch to finished home in one Three.js page](https://x.com/0x_kern/status/2131286680506077280) — @0x_kern — Claude built this house from a sketch to a finished home, right in the browser: not a render or AI video, but one Three.js page with TSL shaders, written by Claude Opus 5.5. It runs in 4 stages on one page: sketch (the first lines on paper), massing model (the volumes go up), detailed model (glass walls, stairs, furniture, trees) and built reality (materials, a pool and evening light).
 - [A robot simulation environment built in about a day](https://x.com/ericli_/status/2131808004307886342) — @ericli_ — Over 2 days the author developed a pipeline for generating what they call some of the richest robot simulation environments. This environment took about a day with Opus 5.5 Medium, with Astra 6.3 for the final polish.
 - [An ink and water simulation](https://x.com/Aurelien_Gz/status/2132529434444153074) — @Aurelien_Gz — While everyone is on GPT-6.3 Astra, the author says Opus 5.5 just made this ink and water simulation, and calls it pure hypnosis.
+- [A neighbourhood of 16 modern family homes, written in JavaScript](https://x.com/G_O_A_T_Onchain/status/2133448673770021145) — @G_O_A_T_Onchain — Made with Claude Code (Opus 5.5), with no AI video generators used: every pixel came from code. A whole neighbourhood is written in JavaScript: 16 modern family homes, each with five bedrooms, a double garage, a balcony and a backyard pool, all cloned from one design.
 
 
 ### Blender & 3D modelling
@@ -1938,6 +1939,7 @@ Video works made with Claude Opus 5.5, each linked to the creator's original X p
 - [A video remade with Opus 5.5 and a ui-motion skill (French)](https://x.com/norwell_tw/status/2132548880910762439) — @norwell_tw — The author made their video with Opus 5.5 and their ui-motion skill. Below it is the original, made with GPT-6.3 Astra and Nano Banana 3. The author says they just had fun remaking it.
 - [A 40-second infinite loop where every pixel is a living 3D world](https://x.com/RezAIT00/status/2132648174791668126) — @RezAIT00 — GPT-6.3 Astra and Claude Opus 5.5 built a 40-second infinite loop where every pixel is a living 3D world, all pure code in one three.js HTML file with a synthesized score (no images, 3D models, or audio files). It took 186 min of generation across 3 sessions: Astra started it, and Opus 5.5 finished and rendered it. The author says the 2 models are kind of insane when working together.
 - [Tokyo on a jelly island: GPT-6.3 Astra vs Opus 5.5](https://x.com/vib3coded/status/2133164968040440050) — @vib3coded — Both models got the same prompt, Tokyo on a jelly island. GPT-6.3 Astra took 19 minutes and $6.22; Claude Opus 5.5 took 33 minutes and $13.56. The author asks what happened to Opus 5.5, and whether it is actually better despite being 2.2x more expensive.
+- [A cron ad: Astra 6.3 vs Opus 5.5](https://x.com/terminaldotshop/status/2132953986810716340) — @terminaldotshop — The author tried out @anomalyco's baku on a cron ad, with the same prompt given to Astra 6.3 and Opus 5.5. The prompt is below the post.
 
 
 ## Notable X / HN showcases
